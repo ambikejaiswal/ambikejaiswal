@@ -11,7 +11,7 @@
 ###
 
 
-<p align="left">🚀 Actively seeking opportunities as a MERN Stack Developer.<br>👯 I’m looking to collaborate on Full-Stack Web Applications, and Open Source contributions.<br>💬 Ask me about React.js, JavaScript, Node.js, Express.js, MongoDB, Git, and Web Development.<br>📫 Reach me at: <a href="mailtocom">ambikejaiswal@gmail.com</a><br>👥 Looking for friends interested in Web Development and AI/ML.<br>🚀 MERN Stack Developer building real-world applications and continuously learning modern technologies.<br></p>
+<p align="left">🚀 Actively seeking opportunities as a MERN Stack Developer.<br>👯 I’m looking to collaborate on Full-Stack Web Applications, and Open Source contributions.<br>💬 Ask me about React.js, JavaScript, Node.js, Express.js, MongoDB, Git, and Web Development.<br>📫 Reach me at: <a href="mailto:ambikejaiswal2512@gmail.com">ambikejaiswal@gmail.com</a><br>👥 Looking for friends interested in Web Development and AI/ML.<br>🚀 MERN Stack Developer building real-world applications and continuously learning modern technologies.<br></p>
 
 
 ###
